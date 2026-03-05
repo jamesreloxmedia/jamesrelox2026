@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design - James Relox</title>
+
+  <link rel="icon" type="image/x-icon" href="/PNG/Dog Emoji.png" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="graphic-design.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+</head>
+
+<body class="page-design">
+
+  <header class="design-header">
+    <video class="header-video" autoplay muted loop playsinline>
+      <source src="https://pub-aa68e60098c54e40b23dd222a922b8c6.r2.dev/Video/Sugat%20Ng%20Liwanag%20(Mixed%20Media).mp4" type="video/mp4">
+    </video>
+
+    <div class="header-overlay"></div>
+
+    <div class="design-header-inner">
+      <a href="index.html" class="design-brand">JAMESRELOX</a>
+
+      <nav class="design-nav">
+        <a href="photo.html">Photo</a>
+        <a href="video.html">Video</a>
+        <a class="active" href="graphic-design.html">Design</a>
+        <a href="index.html#about-preview">Contact</a>
+      </nav>
+
+      <button class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-scrim" id="drawerScrim" aria-hidden="true"></div>
+
+  <aside class="drawer" id="drawer" aria-label="Mobile menu">
+    <button class="drawer-close" id="drawerClose" aria-label="Close Menu">&times;</button>
+    <a href="photo.html">Photo</a>
+    <a href="video.html">Video</a>
+    <a class="active" href="graphic-design.html">Design</a>
+    <a href="index.html#about-preview">Contact</a>
+  </aside>
+
+  <main class="collage-container visible">
+    
+    <section class="design-section">
+      <h2 class="section-title">Square Format (1:1)</h2>
+      <div class="design-grid square">
+        <div class="image-wrapper"><img src="images/placeholder-1.jpg" alt="Design 1"></div>
+        <div class="image-wrapper"><img src="images/placeholder-2.jpg" alt="Design 2"></div>
+        <div class="image-wrapper"><img src="images/placeholder-3.jpg" alt="Design 3"></div>
+        <div class="image-wrapper"><img src="images/placeholder-4.jpg" alt="Design 4"></div>
+        <div class="image-wrapper"><img src="images/placeholder-5.jpg" alt="Design 5"></div>
+        <div class="image-wrapper"><img src="images/placeholder-6.jpg" alt="Design 6"></div>
+      </div>
+    </section>
+
+    <section class="design-section">
+      <h2 class="section-title">Widescreen Format (16:9)</h2>
+      <div class="design-grid wide">
+        <div class="image-wrapper"><img src="images/placeholder-wide-1.jpg" alt="Design Wide 1"></div>
+        <div class="image-wrapper"><img src="images/placeholder-wide-2.jpg" alt="Design Wide 2"></div>
+        <div class="image-wrapper"><img src="images/placeholder-wide-3.jpg" alt="Design Wide 3"></div>
+        <div class="image-wrapper"><img src="images/placeholder-wide-4.jpg" alt="Design Wide 4"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <button id="scroll-up-btn" class="scroll-up-btn" aria-label="Back to Top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <div id="lightbox-modal" class="lightbox-modal">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close">&times;</button>
+
+    <button id="lightbox-prev" class="lightbox-nav prev" aria-label="Previous Image">
+      <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+
+    <img id="lightbox-image" src="" alt="Full Screen View">
+
+    <button id="lightbox-next" class="lightbox-nav next" aria-label="Next Image">
+      <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
+    <footer class="site-footer">
+        <div class="footer-container">
+          <div class="footer-copy">&copy;2026 · All Rights Reserved</div>
+        </div>
+    </footer>
+  <script src="script.js"></script>
+  <div class="page-transition" aria-hidden="true"></div>
+</body>
+</html>
